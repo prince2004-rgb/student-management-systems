@@ -1,0 +1,11 @@
+
+{% extends "layout.html" %}
+{% block title %}Home - Student Fee & Attendance{% endblock %}
+{% block content %}
+<h1>Welcome 👋</h1>
+<p>This is a minimal full‑stack app. Register or log in to manage attendance and fees.</p>
+<p>
+    <a class="btn" href="{{ url_for('login_page') }}">Login</a>
+    <a class="btn secondary" href="{{ url_for('register_page') }}">Register</a>
+</p>
+{% endblock %}
